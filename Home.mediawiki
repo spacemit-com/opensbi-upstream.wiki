@@ -32,9 +32,9 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 !colspan="7" | '''Phase One'''
 |-
-| Platform support || 09/25,2025 || '''Merged''' || [https://lore.kernel.org/all/20250925-smt-k1-8-cores-v3-0-0885a8a70f8e@linux.spacemit.com/ v3, 09/25,2025] || [https://github.com/torvalds/linux/commit/0bcf3ac14626f1c174c262834656603769579497 v1.8] || Xianbin Zhu ||
+| Platform support || 09/25,2025 || '''Merged''' || [https://lore.kernel.org/all/20250925-smt-k1-8-cores-v3-0-0885a8a70f8e@linux.spacemit.com/ v3,09/25,2025] || [https://github.com/torvalds/linux/commit/0bcf3ac14626f1c174c262834656603769579497 v1.8] || Xianbin Zhu ||
 |-
-| SBI HSM extension || 09/25,2025 || '''Merged''' || [https://lore.kernel.org/all/20250925-smt-k1-8-cores-v3-2-0885a8a70f8e@linux.spacemit.com/ v3, 09/25,2025] || [https://github.com/riscv-software-src/opensbi/commit/fb70fe8b98c0e6ca23201bf7014ae85a3ef692b9 v1.8] || Xianbin Zhu ||
+| SBI HSM extension || 09/25,2025 || '''Merged''' || [https://lore.kernel.org/all/20250925-smt-k1-8-cores-v3-2-0885a8a70f8e@linux.spacemit.com/ v3,09/25,2025] || [https://github.com/riscv-software-src/opensbi/commit/fb70fe8b98c0e6ca23201bf7014ae85a3ef692b9 v1.8] || Xianbin Zhu ||
 |-
 | Timer || - || N/A || Built-in || - || - || Supported by default in OpenSBI
 |-
