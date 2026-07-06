@@ -32,9 +32,9 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 | '''Phase one''' || || || || || ||
 |-
-| Platform support || Sep 25, 2025 || Merged || [https://lore.kernel.org/r/20250925-smt-k1-8-cores-v3-1-0885a8a70f8e@linux.spacemit.com v3 1/3] [https://lore.kernel.org/all/15169E392597D319+aOcKujCl8mz4XK4L@kernel.org/ accepted] [https://lore.kernel.org/r/20250925-smt-k1-8-cores-v3-3-0885a8a70f8e@linux.spacemit.com v3 3/3] [https://lore.kernel.org/r/20251124-k1-fix-v1-1-8d7e7a29379e@pigmoral.tech fix v1 (Nov 24, 2025)] || - || Troy Mitchell, Xianbin Zhu ||
+| Platform support || Sep 25, 2025 || Merged || [https://lore.kernel.org/all/20250925-smt-k1-8-cores-v3-0-0885a8a70f8e@linux.spacemit.com/ v3, 09/25,2025] || [https://github.com/torvalds/linux/commit/0bcf3ac14626f1c174c262834656603769579497 v1.8] || Troy Mitchell, Xianbin Zhu ||
 |-
-| SBI HSM extension || Sep 25, 2025 || Merged || [https://lore.kernel.org/r/20250925-smt-k1-8-cores-v3-2-0885a8a70f8e@linux.spacemit.com v3 2/3] || - || Troy Mitchell, Xianbin Zhu ||
+| SBI HSM extension || Sep 25, 2025 || Merged || [https://lore.kernel.org/all/20250925-smt-k1-8-cores-v3-2-0885a8a70f8e@linux.spacemit.com/ v3, 09/25,2025] || [https://github.com/riscv-software-src/opensbi/commit/fb70fe8b98c0e6ca23201bf7014ae85a3ef692b9 v1.8] || Troy Mitchell, Xianbin Zhu ||
 |-
 | Timer || - || N/A || Built-in || - || - || Supported by default in OpenSBI
 |-
