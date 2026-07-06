@@ -30,11 +30,11 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 {| class="wikitable"
 ! Component !! Submitted !! Status !! Link !! Accept !! Owner !! Comments
 |-
-| '''Phase one''' || || || || || ||
+!colspan="7" | '''Phase One'''
 |-
-| Platform support || Sep 25, 2025 || Merged || [https://lore.kernel.org/all/20250925-smt-k1-8-cores-v3-0-0885a8a70f8e@linux.spacemit.com/ v3, 09/25,2025] || [https://github.com/torvalds/linux/commit/0bcf3ac14626f1c174c262834656603769579497 v1.8] || Troy Mitchell, Xianbin Zhu ||
+| Platform support || 09/25,2025 || '''Merged''' || [https://lore.kernel.org/all/20250925-smt-k1-8-cores-v3-0-0885a8a70f8e@linux.spacemit.com/ v3, 09/25,2025] || [https://github.com/torvalds/linux/commit/0bcf3ac14626f1c174c262834656603769579497 v1.8] || Xianbin Zhu ||
 |-
-| SBI HSM extension || Sep 25, 2025 || Merged || [https://lore.kernel.org/all/20250925-smt-k1-8-cores-v3-2-0885a8a70f8e@linux.spacemit.com/ v3, 09/25,2025] || [https://github.com/riscv-software-src/opensbi/commit/fb70fe8b98c0e6ca23201bf7014ae85a3ef692b9 v1.8] || Troy Mitchell, Xianbin Zhu ||
+| SBI HSM extension || 09/25,2025 || '''Merged''' || [https://lore.kernel.org/all/20250925-smt-k1-8-cores-v3-2-0885a8a70f8e@linux.spacemit.com/ v3, 09/25,2025] || [https://github.com/riscv-software-src/opensbi/commit/fb70fe8b98c0e6ca23201bf7014ae85a3ef692b9 v1.8] || Xianbin Zhu ||
 |-
 | Timer || - || N/A || Built-in || - || - || Supported by default in OpenSBI
 |-
@@ -42,9 +42,11 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 | Console (UART) || - || N/A || Built-in || - || - || Supported by default in OpenSBI
 |-
-| Reset || m/d || N/A || x || N/A || - ||
+| I2C || 04/19,2026 || '''Merged''' || [https://lore.kernel.org/all/20260419150857.2705843-1-aurelien@aurel32.net/ v1,04/19,2026] || [https://github.com/riscv-software-src/opensbi/commit/b10e18ec854a80e938a1fc8cf23beb8f8577cbaf v1.9] || Aurelien Jarno || 
 |-
-| '''Phase two''' || || || || || ||
+| Reset || 04/19,2026 || '''Merged''' || [https://lore.kernel.org/all/20260419150857.2705843-3-aurelien@aurel32.net/ v1,04/19,2026] || [https://github.com/riscv-software-src/opensbi/commit/d9637d00bf47a3cc17306fc62e71652c8a83c289 v1.9] || Aurelien Jarno ||
+|-
+!colspan="7" | '''Phase Two'''
 |-
 | PMU extension || m/d || N/A || x || N/A || - ||
 |-
@@ -60,11 +62,11 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 {| class="wikitable"
 ! Component !! Submitted !! Status !! Link !! Accept !! Owner !! Comments
 |-
-| '''Phase one''' || || || || || ||
+!colspan="7" | '''Phase One'''
 |-
-| Platform support || m/d || N/A || x || N/A || - ||
+| Platform support || m/d || WIP || x || N/A || Xianbin Zhu ||
 |-
-| SBI HSM extension || m/d || N/A || x || N/A || - ||
+| SBI HSM extension || m/d || WIP || x || N/A || Xianbin Zhu ||
 |-
 | Timer || m/d || N/A || x || N/A || - ||
 |-
@@ -74,7 +76,7 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 | Reset || m/d || N/A || x || N/A || - ||
 |-
-| '''Phase two''' || || || || || ||
+!colspan="7" | '''Phase Two'''
 |-
 | PMU extension || m/d || N/A || x || N/A || - ||
 |-
