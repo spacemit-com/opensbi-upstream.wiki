@@ -64,9 +64,9 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 !colspan="7" | '''Phase One'''
 |-
-| Platform support || m/d || WIP || x || N/A || Xianbin Zhu ||
+| Platform support || 07/24,2026 || Review || [https://lore.kernel.org/all/20260827-spacemit-k3-v3-0-5d8dbb68539d@linux.spacemit.com/ v3,08/27,2026] || N/A || Xianbin Zhu ||
 |-
-| SBI HSM extension || m/d || WIP || x || N/A || Xianbin Zhu ||
+| SBI HSM extension || 07/24,2026 || Review || [https://lore.kernel.org/all/20260827-spacemit-k3-v3-0-5d8dbb68539d@linux.spacemit.com/ v3,08/27,2026] || N/A || Xianbin Zhu ||
 |-
 | Timer || m/d || N/A || x || N/A || - ||
 |-
